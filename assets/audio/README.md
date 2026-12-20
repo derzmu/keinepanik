@@ -12,6 +12,7 @@ Expected right now:
 | File | Track |
 |---|---|
 | `wecker.mp3` | Wecker |
+| `hallo-keinepanik.mp3` | Hallo |
 
 Durations are read from the files at load time — never write one into the markup.
 A track whose file is missing or fails to load falls back to "bald" on its own,
